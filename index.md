@@ -67,26 +67,39 @@ Developed an end-to-end credit default prediction pipeline by cleaning, integrat
 
 ### [Formula One Constructor Championship Predictions 🏎️](https://github.com/owen-simon/Formula-1-Constructor-Repository.git)
 
-Predictive modeling project forecasting Formula One Constructors' Championship winners using historical race results, team characteristics, driver performance, and engineered competitive metrics.
+Independent data engineering and predictive modeling project focused on developing a comprehensive historical Formula One data repository and forecasting World Constructors' Championship outcomes.
 
 **Overview**
-Developed a machine learning pipeline to estimate each constructor's preseason probability of winning the Formula One Constructors' Championship using historical data from the 2000 through 2025 seasons.
+Developed an end-to-end machine learning pipeline to estimate each constructor's preseason probability of winning the Formula One Constructors' Championship using publicly accessible historical performance data. Following the completion of the 2026 season, the repository is undergoing redevelopment to improve historical coverage, data integrity, reproducibility, and predictive capabilities.
 
 **Highlights**
-- Engineered team, driver, engine, and historical performance features from multiple Formula One seasons
-- Designed a leakage resistant preprocessing pipeline using only information available before each season
-- Implemented expanding window cross validation to preserve the chronological nature of the data
-- Produced preseason championship probability estimates for every constructor
+- Collected and integrated historical Formula One performance data from publicly accessible sources
+- Engineered constructor, driver, power unit, and historical performance predictors
+- Developed a centralized constructor lineage mapping to maintain organizational continuity across changes in ownership, branding, and power unit suppliers
+- Designed a leakage-resistant preprocessing pipeline using only information available before each season
+- Produced preseason championship probability estimates for every constructor competing in the 2026 season
 
 **Modeling**
-- Compared Logistic Regression, Decision Trees, Bagging, Random Forest, Gradient Boosting, AdaBoost, Ridge, LASSO, Elastic Net, Naive Bayes, KNN, Neural Networks, and Support Vector Machines
+- Compared 13 classification algorithms across statistical, tree-based, ensemble, and machine learning approaches
+- Implemented expanding-window cross-validation to preserve temporal relationships and minimize the risk of data leakage
 - Evaluated models using ROC AUC, Accuracy, Precision, Recall, F1 Score, and Specificity
-- Selected a Radial Support Vector Machine as the final model based on cross-validated performance
+- Selected Elastic Net as the final model for generating 2026 preseason championship predictions
+- Evaluated preseason predictions against the final 2026 Constructors' Championship standings
+
+**Ongoing Repository Redevelopment**
+- Expanding historical data collection to encompass all available Formula One seasons, prioritizing official Formula One results
+- Developing reusable R web scraping, data cleaning, and validation workflows
+- Standardizing historical practice, qualifying, sprint, Grand Prix, fastest lap, and championship results
+- Identifying and addressing missing records, inconsistent naming conventions, and historical data quality issues
+- Separating historical data collection and processing from model-specific feature engineering
+- Expanding the modeling period to include seasons beginning in 1997
+- Exploring more detailed representations of technical regulation changes for 2027 preseason predictions
+
 
 **Extras**
-- Comprehensive feature engineering and modeling documentation
-- Prediction visualizations comparing preseason forecasts with the 2026 championship standings
-- Fully reproducible R workflow and project documentation
+- Reusable data processing and feature engineering workflows using R
+- Reproducible Quarto notebooks for data collection, processing, and predictive modeling
+- Prediction visualizations comparing preseason forecasts with actual championship standings
 
 ---
 
