@@ -73,6 +73,7 @@ Developed an end-to-end credit default prediction pipeline by cleaning, integrat
 Independent data engineering and predictive modeling project focused on developing a comprehensive historical Formula One data repository and forecasting World Constructors' Championship outcomes.
 
 **Overview**
+
 Developed an end-to-end machine learning pipeline to estimate each constructor's preseason probability of winning the Formula One Constructors' Championship using publicly accessible historical performance data. Following the completion of the 2026 season, the repository is undergoing redevelopment to improve historical coverage, data integrity, reproducibility, and predictive capabilities.
 
 **Highlights**
