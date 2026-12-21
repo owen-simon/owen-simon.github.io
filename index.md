@@ -6,7 +6,7 @@
 
 Graduate analytics consulting project (MSBA, University of Utah) conducted in collaboration with PBS Utah to develop a data-driven approach to identifying prospective major donors using synthetic constituent, giving, solicitation, and engagement data.
 
-🏆 **Third Place | Fall 2026 MSBA Case Competition, David Eccles School of Business**
+🏆 **Third Place - Fall 2026 MSBA Case Competition, David Eccles School of Business**
 
 **Overview**
 
