@@ -6,6 +6,8 @@
 
 Graduate analytics consulting project (MSBA, University of Utah) conducted in collaboration with PBS Utah to develop a data-driven approach to identifying prospective major donors using synthetic constituent, giving, solicitation, and engagement data.
 
+🏆 **Third Place | Fall 2026 MSBA Case Competition, David Eccles School of Business**
+
 **Overview**
 
 Developed a predictive modeling framework as part of a four-person analytics team to identify current donors most likely to reach the $1,200 annual major donor threshold in the following fiscal year.
@@ -34,6 +36,7 @@ Developed a predictive modeling framework as part of a four-person analytics tea
 - Reusable Python solicitation feature engineering pipeline
 - Reproducible R, SQL, DuckDB, and Quarto workflows
 - Final presentation and actionable fundraising recommendations delivered to PBS Utah
+- [Certificate of Achievement (PDF)](Certificate_of_Achievement.pdf)
 
 ---
 
